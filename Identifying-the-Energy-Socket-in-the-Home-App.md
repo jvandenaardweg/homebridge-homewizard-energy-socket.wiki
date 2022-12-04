@@ -8,7 +8,9 @@ When you Continue, you will have the ability to assign a name to this Energy Soc
 
 But, how do you know which Energy Socket this is?
 
-Because the Homebridge Plugin has no access to the names you assigned to the Energy Sockets, we used the ID to identify each of them. The `3c39727ff1e` in the screenshot represents the ID of the Energy Socket. You can find this ID for each Energy Socket in the Energy app. Open the Energy app, go to your Settings and select an Energy Socket. Below the name of the Energy Socket is the ID:
+Because the Homebridge Plugin has no access to the names you assigned to the Energy Sockets, we used the ID to identify each of them. The `3c39727ff1e` in the screenshot represents the ID of the Energy Socket. You can find this ID for each Energy Socket in the Energy app. 
+
+Open the Energy app, go to your Settings and select an Energy Socket. Below the name of the Energy Socket is the ID:
 
 ![example-energy-socket-id](https://user-images.githubusercontent.com/5155373/205513678-ab43a57d-c156-4540-8548-16d42883c3cc.png)
 
