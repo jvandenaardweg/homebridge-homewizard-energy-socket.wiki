@@ -16,7 +16,7 @@ As you can see in this example, this Energy Socket is connected to my Washing Ma
 
 So we can assign the name "Wasmachine" to this Energy Socket in the Apple Home App.
 
-If you have lots of Energy Sockets, you can leave the names as is, and edit them afterwards. Each accessory in the Home app:
+If you have lots of Energy Sockets, you can leave the names as is, and edit them afterwards. Each accessory in the Home app has their ID listed as a Serial Number:
 
 ![example-accessory-id](https://user-images.githubusercontent.com/5155373/205513910-8f5cd312-5471-42e8-8633-8510f600b0ec.png)
 
