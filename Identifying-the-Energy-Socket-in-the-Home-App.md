@@ -10,7 +10,7 @@ But, how do you know which Energy Socket this is?
 
 There's no way for us the know the name of the Energy Socket you assigned to it within the "Energy" App. But, we do know the ID.
 
-The `3c39727ff1e` in the screenshot represents the ID of the Energy Socket, which you can find for each Energy Socket in the Energy app:
+The `3c39727ff1e` in the screenshot represents the ID of the Energy Socket. You can find this ID for each Energy Socket in the Energy app. Open the Energy app, go to your Settings and select an Energy Socket. Below the name of the Energy Socket is the ID:
 
 ![example-energy-socket-id](https://user-images.githubusercontent.com/5155373/205513678-ab43a57d-c156-4540-8548-16d42883c3cc.png)
 
