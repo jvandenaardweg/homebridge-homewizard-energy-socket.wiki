@@ -22,7 +22,7 @@ Open the Energy app, go to your Settings and select an Energy Socket. Below the 
 
 As you can see in this example, this Energy Socket is connected to my Washing Machine (Wasmachine is Dutch for Washing Machine). So we can assign the name "Wasmachine" to this Energy Socket in the Apple Home App.
 
-If you have lots of Energy Sockets, you can leave the names as is, and edit them afterwards. Each accessory in the Home app has their ID listed as a Serial Number:
+If you have lots of Energy Sockets, you can leave the names as is, and edit them afterwards. Each accessory in the Home app has their ID listed as a Serial Number. Long press on an Energy Socket in the Apple Home app, and go to the settings page by tapping on the settings icon on the bottom right. This will open the screen in the screenshot below.
 
 ![example-accessory-id](https://user-images.githubusercontent.com/5155373/205513910-8f5cd312-5471-42e8-8633-8510f600b0ec.png)
 
