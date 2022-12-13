@@ -15,3 +15,6 @@ You can set the behaviour of `OutletInUse` for each Energy Socket in the plugin'
 Although the Apple Home app exposes the `OutletInUse` characteristic when you view the accessory details, we cannot do anything with it in the Home app as of now. This is a limitation of the Apple Home app, not of this plugin. Home Automations with the `OutletInUse` characteristic currently only work in third-party Home apps, like [Eve for HomeKit](https://apps.apple.com/app/eve-for-homekit/id917695792) or [Controller for HomeKit](https://apps.apple.com/app/controller-for-homekit/id1198176727). 
 
 But you cán create a Personal Automation from within the Shortcuts app to trigger something based on the `OutletInUse` characteristic, as that value is available there when you select the Energy Socket accessory from your Home.
+
+### In a later version
+To work around this Apple Home limitation, we will introduce a separate `Switch` accessory for your Energy Socket within Home. This will allow you to trigger Home Automations by using the Switch's `On` or `Off` state, which represents the `OutletInUse` `Yes` and `No` values.
