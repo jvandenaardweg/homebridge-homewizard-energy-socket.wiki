@@ -1,3 +1,0 @@
-- [Recent releases](https://github.com/jvandenaardweg/homebridge-homewizard-energy-socket/releases)
-- [README](https://github.com/jvandenaardweg/homebridge-homewizard-energy-socket#readme)
-- [Changelog](https://github.com/jvandenaardweg/homebridge-homewizard-energy-socket/blob/main/CHANGELOG.md)
