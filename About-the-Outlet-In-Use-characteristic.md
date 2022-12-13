@@ -1,3 +1,5 @@
+# What is it?
+
 (page being written, not complete yet, feature not available yet)
 
 > The state of an outlet. The corresponding value is a Boolean which is set to true when the outlet is in use, and false otherwise.
