@@ -1,3 +1,5 @@
+(page content is a work in progress, not final)
+
 ## What is it?
 This plugin exposes your Energy Socket to HomeKit as an Outlet [(technical docs)](https://developer.apple.com/documentation/homekit/hmcharacteristictypeoutletinuse). An Outlet is one of the many accessory types HomeKit uses to categorise certain devices and allows you to control it from within the Home app. This Outlet accessory has several Characteristics, where `On` and `OutletInUse` are the ones this plugin uses. 
 
