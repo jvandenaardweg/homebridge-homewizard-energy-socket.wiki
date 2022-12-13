@@ -5,9 +5,9 @@
 > The state of an outlet. The corresponding value is a Boolean which is set to true when the outlet is in use, and false otherwise.
 https://developer.apple.com/documentation/homekit/hmcharacteristictypeoutletinuse
 
-In the context of Homekit, an "Outlet" is the accessory type of an Energy Socket. This Outlet accessory usually has 2 states: On or Off. 
+In the context of Homekit, an "Outlet" is the accessory type of an Energy Socket. This Outlet accessory has several Characteristics, where `On` and `OutletInUse` are the ones this plugin uses. 
 
-This Outlet has another characteristic we can use: OutletInUse.
+We'll explain `OutletInUse` here.
 
 ## Example real world use case
 
