@@ -17,4 +17,4 @@ Although the Apple Home app exposes the `OutletInUse` characteristic when you vi
 But you cán create a Personal Automation from within the Shortcuts app to trigger something based on the `OutletInUse` characteristic, as that value is available there when you select the Energy Socket accessory from your Home.
 
 ### In a later version
-To work around this Apple Home limitation, we will introduce a separate `Switch` accessory for your Energy Socket within Home. This will allow you to trigger Home Automations by using the Switch's `On` or `Off` state, which represents the `OutletInUse` `Yes` and `No` values.
+To work around this Apple Home limitation, we will introduce a separate `Switch` accessory for your Energy Socket within Home App. This will allow you to trigger Home Automations by using the Switch's `On` or `Off` state, which represents the `OutletInUse` `Yes` and `No` values.
