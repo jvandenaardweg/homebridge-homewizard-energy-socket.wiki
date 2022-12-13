@@ -7,7 +7,7 @@ We'll explain `OutletInUse` here.
 
 To explain this I'll use my own real world use case. Like most people, I have a washing machine at home to do the laundry. This machine sits on the top floor in my house and is connected to an Energy Socket. By observing the power usage of my washing machine, I know that when it is using more than 10 watts of power, the washing machine is busy doing the laundry. If it is using anything below 10 watts it's in standby mode. If it's using 0 watts it's off. 
 
-With the `OutletInUse` characteristic we can notify HomeKit if usage on the Energy Socket changes. For example, if the washing machine is using more than 10 watts of power, for at least one minute, set `OutletInUse` to `Yes`. If it falls below 10 watts we set `OutletInUse` to `No`. Now our Apple Home knows about this, and we could trigger automations based on the `OutletInUse` state of this Energy Socket. We could, for example, run a Scene that plays a sound on my Sonos speaker down in the living room notifying about the laundry being finished on the top floor.
+With the `OutletInUse` characteristic we can notify HomeKit if usage on the Energy Socket changes. For example, if the washing machine is using more than 10 watts of power, for at least one minute, set `OutletInUse` to `Yes`. If it falls below 10 watts we set `OutletInUse` to `No`. Now our Apple Home knows about this, and we could trigger automations based on the `OutletInUse` characteristic of this Energy Socket. We could, for example, run a Scene that plays a sound on my Sonos speaker down in the living room notifying about the laundry being finished on the top floor.
 
 You can set the behaviour of `OutletInUse` for each Energy Socket in the config options within Homebridge.
 
