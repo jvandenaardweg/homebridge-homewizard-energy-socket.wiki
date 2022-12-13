@@ -9,7 +9,7 @@ This Outlet has another characteristic we can use: OutletInUse.
 
 ## Example, real world use case
 
-To explain this I'll use my own real world use case. Like most people, I have a washing machine at home to do the laundry. This machine is connected to an Energy Socket and sits on the top floor in my house. By observing the power usage of my washing machine, I know that when it is using more than 10 watts of power, the washing machine is busy doing the laundry.
+To explain this I'll use my own real world use case. Like most people, I have a washing machine at home to do the laundry. This machine sits on the top floor in my house and is connected to an Energy Socket. By observing the power usage of my washing machine, I know that when it is using more than 10 watts of power, the washing machine is busy doing the laundry. If it's using 0 watts it's off. If it is using anything below 10 watts it's in standby mode.
 
 With the `OutletInUse` characteristic I can say that when the washing machine is using more than 10 watts of power, for at least one minute, we set `OutletInUse` to `Yes`. If it falls below 10 watts we set `OutletInUse` to `False`. Now our Apple Home knows about this, and we could trigger automations based on the `OutletInUse` state of this Energy Socket. We could, for example, run a Scene that plays a sound on my Sonos speaker down in the living room notifying about the laundry being finished on the top floor.
 
