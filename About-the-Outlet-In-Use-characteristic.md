@@ -12,4 +12,4 @@ With the `OutletInUse` characteristic we can notify HomeKit if usage on the Ener
 ## Use in automations
 Although the Home app exposes the "Outlet in Use" characteristic when you view the accessory details, we cannot do anything with it in the Home app as of now. Maybe this will change in the future.
 
-Automations using the `OutletInUse` characteristic currently only works in third-party Home apps, like [Eve for HomeKit](https://apps.apple.com/app/eve-for-homekit/id917695792) or [Controller for HomeKit](https://apps.apple.com/app/controller-for-homekit/id1198176727). Or you could use a Personal Automation from within the Shortcuts app to trigger automations based on this characteristic.
+The `OutletInUse` characteristic currently only works in third-party Home apps, like [Eve for HomeKit](https://apps.apple.com/app/eve-for-homekit/id917695792) or [Controller for HomeKit](https://apps.apple.com/app/controller-for-homekit/id1198176727). Or you could use a Personal Automation from within the Shortcuts app to trigger automations based on this characteristic.
