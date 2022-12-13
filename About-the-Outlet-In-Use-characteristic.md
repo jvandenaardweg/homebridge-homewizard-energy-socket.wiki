@@ -11,6 +11,6 @@ This Outlet has another characteristic we can use: OutletInUse.
 
 To explain this I'll use my own real world use case. Like most people, I have a washing machine at home to do the laundry. This machine is connected to an Energy Socket. By observing the power usage of my washing machine, I know that when it is using more than 10 watts of power, the washing machine is busy doing the laundry.
 
-With the `OutletInUse` characteristic I can say that when the washing machine is using more than 10 watts of power, for at least one minute, we set `OutletInUse` as `Yes`. If it falls below 10 watts we set `OutletInUse` to `False`. Now our Apple Home knows about this, and we could trigger automations based on the `OutletInUse` state. We could play a sound on my Sonos speaker notifying about the laundry being finished.
+With the `OutletInUse` characteristic I can say that when the washing machine is using more than 10 watts of power, for at least one minute, we set `OutletInUse` to `Yes`. If it falls below 10 watts we set `OutletInUse` to `False`. Now our Apple Home knows about this, and we could trigger automations based on the `OutletInUse` state of this Energy Socket. We could, for example, play a sound on my Sonos speaker notifying about the laundry being finished.
 
 **Note:** automations using the `OutletInUse` characteristic currently only works in third-party Home apps, like [Eve for HomeKit](https://apps.apple.com/app/eve-for-homekit/id917695792) or [Controller for HomeKit](https://apps.apple.com/app/controller-for-homekit/id1198176727).
