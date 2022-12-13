@@ -14,6 +14,6 @@ With the `OutletInUse` characteristic we can notify HomeKit if usage on the Ener
 You can set the behaviour of `OutletInUse` for each Energy Socket in the config options within Homebridge.
 
 ## Use in automations
-Although the Apple Home app exposes the `OutletInUse` characteristic when you view the accessory details, we cannot do anything with it in the Home app as of now. This is a limitation of the Apple Home app, not of this plugin. The `OutletInUse` characteristic currently only works in third-party Home apps, like [Eve for HomeKit](https://apps.apple.com/app/eve-for-homekit/id917695792) or [Controller for HomeKit](https://apps.apple.com/app/controller-for-homekit/id1198176727). 
+Although the Apple Home app exposes the `OutletInUse` characteristic when you view the accessory details, we cannot do anything with it in the Home app as of now. This is a limitation of the Apple Home app, not of this plugin. Home Automations with the `OutletInUse` characteristic currently only works in third-party Home apps, like [Eve for HomeKit](https://apps.apple.com/app/eve-for-homekit/id917695792) or [Controller for HomeKit](https://apps.apple.com/app/controller-for-homekit/id1198176727). 
 
 You could also create a Personal Automation from within the Shortcuts app to trigger something based on the `OutletInUse` characteristic, as that value is available there.
