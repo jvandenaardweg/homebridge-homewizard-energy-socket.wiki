@@ -9,7 +9,7 @@ In the context of Homekit, an "Outlet" is the accessory type of an Energy Socket
 
 This Outlet has another characteristic we can use: OutletInUse.
 
-## Example, real world use case
+## Example real world use case
 
 To explain this I'll use my own real world use case. Like most people, I have a washing machine at home to do the laundry. This machine sits on the top floor in my house and is connected to an Energy Socket. By observing the power usage of my washing machine, I know that when it is using more than 10 watts of power, the washing machine is busy doing the laundry. If it's using 0 watts it's off. If it is using anything below 10 watts it's in standby mode.
 
