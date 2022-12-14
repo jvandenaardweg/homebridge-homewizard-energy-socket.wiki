@@ -1,6 +1,6 @@
 (this page is a work in progress)
 
-## Outlet In Use
+## Use Outlet In Use
 When enabled, the "Outlet In Use" characteristic will be shown as "Yes" if the device plugged in the Energy Socket is consuming a certain amount of power. You can trigger automations based on this characteristic.
 [Learn more about it in the Wiki](https://github.com/jvandenaardweg/homebridge-homewizard-energy-socket/wiki/About-the-Outlet-In-Use-characteristic).
 
