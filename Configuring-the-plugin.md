@@ -11,5 +11,5 @@ When `outletInUse.isActive = true` the plugin will fetch the current power consu
 | Option | Type | Description |
 | --- | --- | --- |
 | `isActive` | `boolean` | Set to `true` to enable setting the `OutletInUse` characteristic. Set to `false` to disable. It defaults to `false`. |
-| `threshold` | `number` | The threshold in watts. When the power consumption is higher than this threshold, the "Outlet In Use" characteristic will be shown as "Yes" in the Home app. Otherwise it shows "No". Defaults to `5` watt. |
-| `thresholdDuration` | `number` | The duration in seconds. When the power consumption is higher than the threshold for this duration, the "Outlet In Use" characteristic will be shown as "Yes" in the Home app. Otherwise it shows "No". Defaults to `10` seconds. |
+| `threshold` | `number` | The threshold in watts. When the power consumption is higher than this threshold, the "Outlet In Use" characteristic will be shown as "Yes" in the Home app. Otherwise it shows "No". Only works when `isActive` is `true`. Defaults to `5` watt. |
+| `thresholdDuration` | `number` | The duration in seconds. When the power consumption is higher than the threshold for this duration, the "Outlet In Use" characteristic will be shown as "Yes" in the Home app. Otherwise it shows "No". Only works when `isActive` is `true`. Defaults to `10` seconds. |
