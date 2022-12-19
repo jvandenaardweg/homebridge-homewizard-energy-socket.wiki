@@ -11,6 +11,8 @@ With the `OutletInUse` characteristic we can notify HomeKit if usage on the Ener
 
 You can set the behaviour of `OutletInUse` for each Energy Socket in the plugin's config options within Homebridge.
 
+Use the "Verbose loggin" option in the plugin settings to determine what your threshold should be. The verbose logging option will log the power consumption every second and shares information for you to determine the right treshold for your machine. 
+
 ## Use in automations
 Although the Apple Home app exposes the `OutletInUse` characteristic when you view the accessory details, we cannot do anything with it in the Home app as of now. This is a limitation of the Apple Home app, not of this plugin. Home Automations with the `OutletInUse` characteristic currently only work in third-party Home apps, like [Eve for HomeKit](https://apps.apple.com/app/eve-for-homekit/id917695792) or [Controller for HomeKit](https://apps.apple.com/app/controller-for-homekit/id1198176727). 
 
